@@ -1,0 +1,6 @@
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Development dependencies (install with: pip install -r requirements.txt -r requirements-dev.txt)
+# See requirements-dev.txt for testing and linting tools
